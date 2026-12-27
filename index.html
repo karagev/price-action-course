@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102c32"><meta name="description" content="基于专业教材的中文价格行为学系统课程，逐根读盘、原创K线图解和章节练习。">
+<title>价格行为学 · 系统课程</title>
+<link rel="stylesheet" href="styles.css?v=20261227-m15-qa">
+<script defer src="course.js?v=20261227-m15-qa"></script><script defer src="lessons.js?v=20261227-m15-qa"></script><script defer src="labs.js?v=20261227-m15-qa"></script><script defer src="app.js?v=20261227-m15-qa"></script>
+</head>
+<body>
+<div class="shell">
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="sidebar" id="sidebar" aria-label="课程导航">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div><strong>价格行为学</strong><small>PRICE ACTION COURSE</small></div><button id="close-menu" class="close-menu" aria-label="关闭课程目录">×</button></div>
+    <div class="side-nav">
+      <button class="side-link" data-nav="home"><span class="nav-icon">▤</span> 课程总览</button>
+      <button class="side-link" data-nav="glossary"><span class="nav-icon">Aa</span> 术语库</button>
+      <button class="side-link" data-nav="review"><span class="nav-icon">◎</span> 错题复习 <span class="side-count" id="wrong-count"></span></button>
+    </div>
+    <div class="nav-label">课程目录 <span>127 节</span></div>
+    <div class="course-nav" id="course-nav"></div>
+    <div class="side-foot">
+      <div class="mini-progress"><span>已学课程</span><strong id="side-progress">0 / 127</strong></div><div class="meter"><i id="side-meter"></i></div>
+      <small>进度保存在当前浏览器</small>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <button id="menu-button" class="menu-button" aria-label="打开课程目录" aria-expanded="false">☰</button>
+      <div class="top-title" id="header-title">课程总览</div>
+      <div class="search-wrap"><button class="search-toggle" id="search-button" aria-label="搜索课程"><span class="search-icon" aria-hidden="true"></span><span>搜索课程与术语</span><kbd>⌘ K</kbd></button></div>
+      <button class="theme-button" id="theme-button" aria-label="切换阅读主题" title="切换阅读主题">◐</button>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="footer">价格行为学 · V3.0 </footer>
+  </div>
+</div>
+<dialog id="search-dialog" class="search-dialog">
+  <div class="search-head"><span class="search-icon"></span><input id="search-input" type="search" placeholder="搜索章节、知识点或英文术语" aria-label="搜索章节与术语"><button id="close-search" aria-label="关闭搜索">×</button></div>
+  <div id="search-results" class="search-results"></div>
+</dialog>
+<noscript>请开启 JavaScript 以使用课程目录、图解和练习。</noscript>
+<dialog id="term-definition-dialog" class="term-definition-dialog" aria-labelledby="term-definition-title"><h3 id="term-definition-title"></h3><p id="term-definition-text"></p><button type="button" class="primary" id="term-definition-close">明白了</button></dialog>
+</body></html>
